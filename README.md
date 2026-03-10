@@ -1,5 +1,17 @@
 # Getting Started with Create React App
 
+## Google OAuth Setup
+
+1. Create OAuth credentials in Google Cloud Console.
+2. Use an OAuth 2.0 Web Client and copy the Client ID.
+3. Create a `.env` file in the project root and add:
+
+	`REACT_APP_GOOGLE_CLIENT_ID=your-google-client-id.apps.googleusercontent.com`
+
+4. Restart the dev server after changing environment variables.
+
+Important: only the Google Client ID should be in this React app. Never put your Google Client Secret (key) in frontend code.
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
